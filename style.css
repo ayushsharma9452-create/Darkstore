@@ -1,0 +1,90 @@
+
+*{box-sizing:border-box}
+body{
+ margin:0;background:#050505;color:white;
+  font-family:Arial,sans-serif
+  }
+  header{
+   display:flex;justify-content:space-between;align-items:center;
+    padding:18px 6%;border-bottom:1px solid #333;
+     position:sticky;top:0;background:#050505;z-index:5
+     }
+     .logo{color:white;text-decoration:none;font-size:22px;font-weight:900}
+     .logo span{color:#888}
+     nav{display:flex;gap:8px;flex-wrap:wrap}
+     button{
+      background:white;color:black;border:0;padding:11px 15px;
+       font-weight:bold;cursor:pointer;border-radius:3px
+       }
+       button:disabled{opacity:.4;cursor:not-allowed}
+       button:hover{background:#ccc}
+       .hero{
+        padding:75px 8%;border-bottom:1px solid #333;
+         background:linear-gradient(120deg,#171717,#050505)
+         }
+         .hero p{color:#aaa;letter-spacing:3px}
+         .hero h1{font-size:clamp(42px,8vw,85px);line-height:1;margin:20px 0}
+         .hero h1 span{color:#777}
+         main{padding:35px 6%;max-width:1300px;margin:auto}
+         .toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+         .toolbar h2{margin-right:auto}
+         input,select,textarea{
+          display:block;width:100%;padding:13px;margin:10px 0;
+           background:#111;color:white;border:1px solid #444;border-radius:3px
+           }
+           .toolbar input{width:220px}
+           .toolbar select{width:180px}
+           .products{
+            display:grid;grid-template-columns:repeat(4,1fr);
+             gap:15px;margin-top:25px
+             }
+             .product{background:#111;border:1px solid #333;padding:15px}
+             .product-image{
+              height:150px;display:grid;place-items:center;
+               background:#1c1c1c;font-size:48px;font-weight:bold
+               }
+               .product h3{font-size:16px}
+               .product p{color:#aaa;font-size:12px}
+               .product strong{font-size:18px}
+               .product button{display:block;width:100%;margin-top:12px}
+               .message{color:#aaa;border:1px solid #333;padding:12px}
+               #cartSection,#accountSection,#adminSection{
+                margin-top:35px;padding:20px;border:1px solid #444;background:#101010
+                }
+                .order{
+                 border:1px solid #444;padding:15px;margin:12px 0;
+                  overflow-wrap:anywhere
+                  }
+                  .order small{color:#aaa}
+                  .order select{max-width:220px}
+                  .modal{
+                   position:fixed;inset:0;background:#000d;z-index:10;
+                    display:grid;place-items:center;padding:15px
+                    }
+                    .modal-box{
+                     width:min(430px,100%);background:#101010;
+                      border:1px solid #555;padding:25px;position:relative
+                      }
+                      .close{position:absolute;right:12px;top:10px;font-size:23px}
+                      .tabs{display:flex;gap:10px}
+                      .tabs button{flex:1}
+                      .modal-box form button{width:100%;margin-top:12px}
+                      .modal-box small{color:#999}
+                      [hidden]{display:none!important}
+                      footer{
+                       border-top:1px solid #333;padding:25px;text-align:center;color:#777
+                       }
+                       @media(max-width:850px){
+                        .products{grid-template-columns:repeat(2,1fr)}
+                        }
+                        @media(max-width:520px){
+                         header{padding:12px 3%;align-items:flex-start;gap:8px}
+                          .logo{font-size:17px}
+                           nav{justify-content:flex-end}
+                            nav button{padding:9px;font-size:11px}
+                             .products{gap:8px}
+                              .product{padding:9px}
+                               .product-image{height:110px}
+                                .toolbar input,.toolbar select{width:100%}
+                                }
+                                
